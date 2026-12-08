@@ -1,0 +1,30 @@
+© 2026 Giantucchi. Todos los derechos reservados.
+
+LICENCIA PROPIETARIA DE USO — GIANTUCCHI AGENT DESK
+
+1. Titularidad y Copyright:
+   Giantucchi Agent Desk, su código compilado, arquitectura, interfaz gráfica,
+   logotipo, marca y documentación son propiedad exclusiva de Giantucchi.
+
+2. Alcance de Uso Permitido:
+   Se autoriza al usuario final autorizado por Giantucchi a instalar y ejecutar
+   los binarios nativos distribuidos para Linux, Windows 10 y Windows 11, e
+   integrarlos con su sistema operativo, terminales y herramientas locales de
+   desarrollo dentro de su organización o flujo de trabajo autorizado.
+
+3. Restricciones Estrictas:
+   No se permite modificar, editar, descompilar, desensamblar, aplicar
+   ingeniería inversa, extraer recursos protegidos ni redistribuir variantes
+   alteradas del software ejecutable compilado sin autorización previa por
+   escrito de Giantucchi.
+
+4. Integridad y Actualizaciones:
+   Las actualizaciones oficiales se distribuyen únicamente a través del enlace
+   común oficial de Giantucchi con firma criptográfica Ed25519 y verificación
+   SHA-256 antes de su aplicación, previa aceptación explícita del usuario.
+
+5. Telemetría y Privacidad:
+   Cuando el usuario otorga consentimiento en la aplicación, la telemetría
+   operativa registra exclusivamente versión, sistema operativo, proveedor,
+   modelo, nivel de pensamiento, estado, duración e identificador de persona.
+   Nunca se recopilan prompts, código fuente ni claves API.
